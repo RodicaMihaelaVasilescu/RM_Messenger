@@ -23,3 +23,6 @@ bld/
 
 .vs/
 .DS_Store
+
+# Get Nuget from https://www.nuget.org/ and place it in project's root
+nuget.exe
